@@ -1,4 +1,5 @@
 To configure a PC in Packet Tracer:
+
     1. Click on the PC you would like to configure.
     2. Click the _Config_ tab.
     3. Click the _FastEthernet0_ tab.
