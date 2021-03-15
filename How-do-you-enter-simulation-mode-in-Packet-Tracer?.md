@@ -1,0 +1,1 @@
+To enter simulation mode in Packet Tracer you must click on the button that says simulation at the bottom right. From there you can choose which protocols to record and watch them happen in real-time.
