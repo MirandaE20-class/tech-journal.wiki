@@ -1,4 +1,5 @@
 To configure RIP v2 in Packet Tracer on a router:
+    
     * Open the CLI interface for the router.
     * Type the command _enable_ and hit enter.
     * Type the command _config_ and hit enter twice.
